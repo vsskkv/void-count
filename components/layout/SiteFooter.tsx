@@ -44,7 +44,7 @@ export const SiteFooter = () => {
           <p className="text-xs sm:text-sm text-slate-300">&copy; 2026 Void Count. All rights reserved.</p>
           <VersionLabel />
           <p className="mt-2 text-slate-400 text-[10px] sm:text-xs">
-            Made by <a href="https://vikramsinghkainth.com/venture-consultancy/" target="_blank" rel="noopener noreferrer" className="hover:text-purple-400 transition-colors">Venture Consultancy</a>
+            Website by <a href="https://vikramsinghkainth.com/" target="_blank" rel="noopener noreferrer" className="hover:text-purple-400 transition-colors">Vikram Singh Kainth</a>
           </p>
         </div>
       </div>
